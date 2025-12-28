@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "firebase": "^12.7.0",
+    "framer-motion": "^12.23.26",
+    "lucide-react": "^0.562.0",
+    "react-hot-toast": "^2.6.0",
+    "tailwind-merge": "^3.4.0"
+  }
+}
